@@ -1,14 +1,22 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="REA Android Banner" width="100%" />
+```text
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║   ██████╗ ███████╗ █████╗      █████╗ ███╗   ██╗██████╗ ██████╗      ║
+║   ██╔══██╗██╔════╝██╔══██╗    ██╔══██╗████╗  ██║██╔══██╗██╔══██╗     ║
+║   ██████╔╝█████╗  ███████║    ███████║██╔██╗ ██║██║  ██║██████╔╝     ║
+║   ██╔══██╗██╔══╝  ██╔══██║    ██╔══██║██║╚██╗██║██║  ██║██╔══██╗     ║
+║   ██║  ██║███████╗██║  ██║    ██║  ██║██║ ╚████║██████╔╝██║  ██║     ║
+║   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝     ║
+║                                                                      ║
+║        MOBILE STATIC & APK INSPECTOR  •  NO ROOT  •  NO PC           ║
+║                     ENGINEERED BY HUZEF DEV                          ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
 
-<p>
-  <img src="[https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B](https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Root-Not%20Required-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Root-Not%20Required-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Engine-Apktool%20%2B%20Jadx-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Engine-Apktool%20%2B%20Jadx-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Release-v1.0.0-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Release-v1.0.0-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Author-Huzef%20Dev-F59E0B?style=for-the-badge&logo=github&logoColor=0B0F19](https://img.shields.io/badge/Author-Huzef%20Dev-F59E0B?style=for-the-badge&logo=github&logoColor=0B0F19)" />
-</p>
+**`PLATFORM: ANDROID (TERMUX)`** • **`ROOT: NOT REQUIRED`** • **`ENGINE: APKTOOL + JADX`** • **`RELEASE: v1.0.0`**
 
 </div>
 
@@ -16,7 +24,7 @@
 
 ### Overview
 
-**REA Android** is a terminal-native static inspection utility engineered for **Termux**. It automates binary fingerprinting, native `.so` library auditing, `AndroidManifest.xml` extraction, and DEX-to-Java decompilation on unrooted Android devices without requiring a PC.
+**REA Android** is a terminal-native static inspection utility engineered for **Termux**. It automates binary fingerprinting, native `.so` library auditing, `AndroidManifest.xml` extraction, and DEX-to-Java decompilation on unrooted Android devices without requiring a desktop workstation.
 
 ### Pipeline Architecture
 
@@ -34,14 +42,14 @@
 ### Step-by-Step User Guide
 
 #### Step 1: Install Termux & Setup Storage
-1. Install the latest **Termux** app from **F-Droid** (do not use the outdated Play Store version).
-2. Open Termux and grant storage access so you can inspect APKs from your `Downloads` folder:
+1. Install the latest **Termux** app from **F-Droid** (avoid the outdated Play Store build).
+2. Open Termux and grant storage permission so you can access APKs in your `Downloads` folder:
 ```bash
 termux-setup-storage
 ```
 
 #### Step 2: One-Command Installation
-Copy and paste these commands into Termux to clone the repository and auto-install `openjdk-17`, `apktool`, `jadx`, and the `inspect` CLI tool:
+Copy and paste these commands into Termux to clone the repository and automatically install `openjdk-17`, `apktool`, `jadx`, and the `inspect` CLI command:
 ```bash
 pkg update -y && pkg install -y git
 git clone https://github.com/huzefdev/rea-android.git
@@ -50,29 +58,29 @@ bash install.sh
 ```
 
 #### Step 3: Inspect Any APK File
-Run the `inspect` command followed by the path to your APK file:
+Run `inspect` followed by the path to your target APK:
 ```bash
 inspect /sdcard/Download/your_app.apk
 ```
 
-#### Step 4: View Extracted Code & Manifest
-Once complete, a new folder (`./inspect_out_<appname>/`) is created in your current directory:
+#### Step 4: Browse Extracted Code & Manifest
+Once finished, open the generated `./inspect_out_<appname>/` directory:
 ```bash
 cd inspect_out_*
 ls
 ```
-* **`resources/AndroidManifest.xml`** — View declared permissions, activities, and app configuration.
-* **`resources/res/`** — View extracted XML layouts, strings, and assets.
-* **`source/`** — Browse decompiled Java classes and application logic.
+* **`resources/AndroidManifest.xml`** — Declared permissions, activities, services, and package metadata.
+* **`resources/res/`** — Decoded XML UI layouts, strings, and assets.
+* **`source/`** — Decompiled Java classes and application logic.
 
 ---
 
 ### Disclaimer
 
-Built strictly for **educational research, learning Android app architecture, and auditing open-source or self-built applications**.
+Built strictly for **educational research, learning Android application architecture, and auditing open-source or self-built applications**.
 
 ---
 
 <div align="center">
-  <sub>Built by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)"><b>Huzef Dev</b></a> • <a href="[https://youtube.com/@HuzefDev](https://youtube.com/@HuzefDev)">YouTube</a></sub>
+  <b>Engineered by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)">Huzef Dev</a></b> • <a href="[https://youtube.com/@HuzefDev](https://youtube.com/@HuzefDev)">YouTube</a>
 </div>
