@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=680&lines=REA+ANDROID+%7C+MOBILE+STATIC+INSPECTOR;NO+ROOT+%E2%80%A2+NO+PC+%E2%80%A2+100%25+TERMUX+NATIVE;ENGINEERED+BY+HUZEF+DEV](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=680&lines=REA+ANDROID+%7C+MOBILE+STATIC+INSPECTOR;NO+ROOT+%E2%80%A2+NO+PC+%E2%80%A2+100%25+TERMUX+NATIVE;ENGINEERED+BY+HUZEF+DEV)" alt="REA Android" />
+<img src="./assets/banner.svg" alt="REA Android Banner" width="100%" />
 
 <p>
   <img src="[https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B](https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B)" />
