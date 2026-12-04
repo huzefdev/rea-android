@@ -1,0 +1,15 @@
+#!/data/data/com.termux/files/usr/bin/bash
+GOLD='\033[1;33m'; WHITE='\033[1;37m'; GRAY='\033[0;90m'; GREEN='\033[1;32m'; RED='\033[1;31m'; NC='\033[0m'
+clear
+echo -e "${GOLD}  REA ANDROID${WHITE}| Mobile Static & APK Inspector ${GRAY}(by Huzef Dev)${NC}"
+echo -e "${GRAY}  ────────────────────────────────────────────────────────────${NC}"
+TARGET="$1"
+[ -z "$TARGET" ] \vert{}\vert{} [ ! -f "$TARGET" ] && echo -e "${RED}[!] Usage:${NC} inspect <file.apk>" && exit 1
+OUT_DIR="./inspect_out_$(basename "$TARGET" \vert{} sed 's/\.[^.]*$//')"
+mkdir -p "$OUT_DIR"
+echo -e "${GOLD}[01/04]${WHITE} Target Fingerprint${NC}" && file "$TARGET"
+echo -e "\n${GOLD}[02/04]${WHITE} Native Libraries (.so)${NC}" && (unzip -l "$TARGET" 2>/dev/null | grep "\.so" || echo -e "${GRAY}  None${NC}")
+echo -e "\n${GOLD}[03/04]${WHITE} Unpacking Manifest & Resources (apktool)${NC}" && apktool d -f "$TARGET" -o "$OUT_DIR/resources" >/dev/null 2>&1
+[ -f "$OUT_DIR/resources/AndroidManifest.xml" ] && grep "uses-permission" "$OUT_DIR/resources/AndroidManifest.xml" | sed 's/^[ \t]*/  /'
+echo -e "\n${GOLD}[04/04]${WHITE} Decompiling Bytecode to Java (jadx)${NC}" && jadx -d "$OUT_DIR/source" "$TARGET" >/dev/null 2>&1
+echo -e "${GREEN}[+] Done! Output saved to $OUT_DIR${NC}"
