@@ -1,14 +1,8 @@
 <div align="center">
 
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=680&lines=REA+ANDROID+%7C+MOBILE+STATIC+INSPECTOR;NO+ROOT+%E2%80%A2+NO+PC+%E2%80%A2+100%25+TERMUX+NATIVE;ENGINEERED+BY+HUZEF+DEV](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=25&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=680&lines=REA+ANDROID+%7C+MOBILE+STATIC+INSPECTOR;NO+ROOT+%E2%80%A2+NO+PC+%E2%80%A2+100%25+TERMUX+NATIVE;ENGINEERED+BY+HUZEF+DEV)" alt="REA Android" />
+# REA ANDROID — MOBILE STATIC INSPECTOR
 
-<p>
-  <img src="[https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B](https://img.shields.io/badge/Platform-Android%20(Termux)-0B0F19?style=for-the-badge&logo=android&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Root-Not%20Required-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Root-Not%20Required-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Engine-Apktool%20%2B%20Jadx-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Engine-Apktool%20%2B%20Jadx-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Release-v1.0.0-0B0F19?style=for-the-badge&logoColor=F59E0B](https://img.shields.io/badge/Release-v1.0.0-0B0F19?style=for-the-badge&logoColor=F59E0B)" />
-  <img src="[https://img.shields.io/badge/Author-Huzef%20Dev-F59E0B?style=for-the-badge&logo=github&logoColor=0B0F19](https://img.shields.io/badge/Author-Huzef%20Dev-F59E0B?style=for-the-badge&logo=github&logoColor=0B0F19)" />
-</p>
+**`NO ROOT` • `NO PC` • `100% TERMUX NATIVE` • `BY HUZEF DEV`**
 
 </div>
 
@@ -50,7 +44,7 @@ bash install.sh
 ```
 
 #### Step 3: Inspect Any APK File
-Run the `inspect` command followed by the path to your APK file:
+Run `inspect` followed by the path to your APK file:
 ```bash
 inspect /sdcard/Download/your_app.apk
 ```
@@ -61,9 +55,9 @@ Once complete, a new folder (`./inspect_out_<appname>/`) is created in your curr
 cd inspect_out_*
 ls
 ```
-* **`resources/AndroidManifest.xml`** — View declared permissions, activities, and app configuration.
-* **`resources/res/`** — View extracted XML layouts, strings, and assets.
-* **`source/`** — Browse decompiled Java classes and application logic.
+* **`resources/AndroidManifest.xml`** — Declared permissions, activities, and app configuration.
+* **`resources/res/`** — Extracted XML layouts, strings, and assets.
+* **`source/`** — Decompiled Java classes and application logic.
 
 ---
 
@@ -74,5 +68,5 @@ Built strictly for **educational research, learning Android app architecture, an
 ---
 
 <div align="center">
-  <sub>Built by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)"><b>Huzef Dev</b></a> • <a href="[https://youtube.com/@HuzefDev](https://youtube.com/@HuzefDev)">YouTube</a></sub>
+  <b>Engineered by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)">Huzef Dev</a></b> • <a href="[https://youtube.com/@HuzefDev](https://youtube.com/@HuzefDev)">YouTube</a>
 </div>
