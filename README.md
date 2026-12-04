@@ -4,7 +4,11 @@
 
 **`NO ROOT` • `NO PC` • `100% TERMUX NATIVE` • `BY HUZEF DEV`**
 
-### [▶ Watch Full Video Walkthrough on YouTube](https://youtu.be/eyyL8VxHY64)
+<br>
+
+[![Watch Full Video Walkthrough on YouTube](https://img.youtube.com/vi/eyyL8VxHY64/maxresdefault.jpg)](https://youtu.be/eyyL8VxHY64)
+
+**[▶ Watch Full Video Walkthrough on YouTube](https://youtu.be/eyyL8VxHY64)**
 
 </div>
 
@@ -12,7 +16,7 @@
 
 ### Overview
 
-**REA Android** is a terminal-native static inspection utility engineered for **Termux**. It automates binary fingerprinting, native `.so` library auditing, `AndroidManifest.xml` extraction, and DEX-to-Java decompilation on unrooted Android devices without requiring a PC.
+**REA Android** is a terminal-native static inspection utility engineered for **Termux**. It automates binary fingerprinting, native `.so` library auditing, `AndroidManifest.xml` extraction, and DEX-to-Java decompilation on unrooted Android devices without requiring a PC[span_1](start_span)[span_1](end_span).
 
 ### Pipeline Architecture
 
@@ -30,14 +34,14 @@
 ### Step-by-Step User Guide
 
 #### Step 1: Install Termux & Setup Storage
-1. Install the latest **Termux** app from **F-Droid** (do not use the outdated Play Store version).
-2. Open Termux and grant storage access so you can inspect APKs from your `Downloads` folder:
+1. Install the latest **Termux** app from **F-Droid** (do not use the outdated Play Store version)[span_2](start_span)[span_2](end_span).
+2. Open Termux and grant storage access so you can inspect APKs from your `Downloads` folder[span_3](start_span)[span_3](end_span):
 ```bash
 termux-setup-storage
 ```
 
 #### Step 2: One-Command Installation
-Copy and paste these commands into Termux to clone the repository and auto-install `openjdk-17`, `apktool`, `jadx`, and the `inspect` CLI tool:
+Copy and paste these commands into Termux to clone the repository and auto-install `openjdk-17`, `apktool`, `jadx`, and the `inspect` CLI tool[span_4](start_span)[span_4](end_span):
 ```bash
 pkg update -y && pkg install -y git
 git clone https://github.com/huzefdev/rea-android.git
@@ -46,7 +50,7 @@ bash install.sh
 ```
 
 #### Step 3: Inspect Any APK File
-Run `inspect` followed by the path to your APK file:
+Run `inspect` followed by the path to your APK file[span_5](start_span)[span_5](end_span):
 ```bash
 inspect /sdcard/Download/your_app.apk
 ```
@@ -58,7 +62,7 @@ cd inspect_out_*
 ls
 ```
 * **`resources/AndroidManifest.xml`** — Declared permissions, activities, and app configuration.
-* **`resources/res/`** — Extracted XML layouts, strings, and assets.
+* **`resources/res/`** — Decoded XML layouts, strings, and assets.
 * **`source/`** — Decompiled Java classes and application logic.
 
 ---
