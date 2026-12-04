@@ -4,6 +4,8 @@
 
 **`NO ROOT` • `NO PC` • `100% TERMUX NATIVE` • `BY HUZEF DEV`**
 
+### [▶ Watch Full Video Walkthrough on YouTube](https://youtu.be/eyyL8VxHY64)
+
 </div>
 
 ---
@@ -68,5 +70,5 @@ Built strictly for **educational research, learning Android app architecture, an
 ---
 
 <div align="center">
-  <b>Engineered by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)">Huzef Dev</a></b> • <a href="[https://youtube.com/@HuzefDev](https://youtube.com/@HuzefDev)">YouTube</a>
+  <b>Engineered by <a href="[https://github.com/huzefdev](https://github.com/huzefdev)">Huzef Dev</a></b> • <a href="[https://youtu.be/eyyL8VxHY64](https://youtu.be/eyyL8VxHY64)">YouTube Walkthrough</a>
 </div>
