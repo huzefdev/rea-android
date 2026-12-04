@@ -1,22 +1,8 @@
 <div align="center">
 
-```text
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║   ██████╗ ███████╗ █████╗      █████╗ ███╗   ██╗██████╗ ██████╗      ║
-║   ██╔══██╗██╔════╝██╔══██╗    ██╔══██╗████╗  ██║██╔══██╗██╔══██╗     ║
-║   ██████╔╝█████╗  ███████║    ███████║██╔██╗ ██║██║  ██║██████╔╝     ║
-║   ██╔══██╗██╔══╝  ██╔══██║    ██╔══██║██║╚██╗██║██║  ██║██╔══██╗     ║
-║   ██║  ██║███████╗██║  ██║    ██║  ██║██║ ╚████║██████╔╝██║  ██║     ║
-║   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝     ║
-║                                                                      ║
-║        MOBILE STATIC & APK INSPECTOR  •  NO ROOT  •  NO PC           ║
-║                     ENGINEERED BY HUZEF DEV                          ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
-```
+<img src="[https://raw.githubusercontent.com/huzefdev/rea-android/main/assets/header.svg](https://raw.githubusercontent.com/huzefdev/rea-android/main/assets/header.svg)" width="700" alt="REA Android" />
 
-**`PLATFORM: ANDROID (TERMUX)`** • **`ROOT: NOT REQUIRED`** • **`ENGINE: APKTOOL + JADX`** • **`RELEASE: v1.0.0`**
+**`ANDROID (TERMUX)`** • **`NO ROOT`** • **`NO PC`** • **`APKTOOL + JADX`** • **`v1.0.0`**
 
 </div>
 

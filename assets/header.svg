@@ -1,0 +1,18 @@
+<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" viewBox="0 0 700 85" width="700" height="85">
+  <defs>
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="35%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#FEF08A">
+        <animate attributeName="offset" values="0.1;0.9;0.1" dur="3s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="65%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <text x="350" y="38" text-anchor="middle" fill="url(#goldShimmer)" font-family="monospace" font-weight="bold" font-size="30" letter-spacing="4">REA ANDROID</text>
+  <text x="350" y="66" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="13" letter-spacing="2">
+    MOBILE STATIC INSPECTOR • BY HUZEF DEV
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.5s" repeatCount="indefinite"/>
+  </text>
+</svg>
